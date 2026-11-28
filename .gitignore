@@ -1,0 +1,60 @@
+# .NET - build files
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Test results and coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Logs and temporary files
+[Ll]ogs/
+*.log
+*.tmp
+*.bak
+*.cache
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.Production.json
+*.pfx
+*.p12
+*.key
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
